@@ -1,4 +1,4 @@
-# KACGI
+# REDIM
 
 **Official Implementation for the Paper:**  
 **REDIM: Relation-Enhanced Hierarchical Dependency Modeling for Missing-Value Imputation in Tabular Data**
@@ -43,6 +43,6 @@ If you find this code useful, please consider citing our paper:
   title     = {REDIM: Relation-Enhanced Hierarchical Dependency Modeling for Missing-Value Imputation in Tabular Data},
   author    = {},
   journal   = {},
-  year      = {2025}
+  year      = {2026}
 }
 ```
