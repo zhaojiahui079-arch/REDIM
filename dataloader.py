@@ -34,7 +34,7 @@ def Adultloader(batchSize, missing_rate=0.2):
         train_dataset,
         batch_size=batchSize,
         shuffle=True,
-        drop_last=True
+        drop_last=False
     )
 
     test_dataset = list(zip(test_sample, test_combined, test_mask))
@@ -42,8 +42,8 @@ def Adultloader(batchSize, missing_rate=0.2):
     test_loader = torch.utils.data.DataLoader(
         test_dataset,
         batch_size=batchSize,
-        shuffle=True,
-        drop_last=True
+        shuffle=False,
+        drop_last=False
     )
 
     return train_loader, test_loader
