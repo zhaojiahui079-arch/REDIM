@@ -211,7 +211,7 @@ class GMVAE(nn.Module):
         denominator = 0
 
         V =  self.V
-        transformed_templates = transformed_templates.view(32, -1)  
+        transformed_templates = transformed_templates.reshape(X.size(0), -1)  
         for i in range(10):
             x_sample = self.reparameterize(mu_x, logvar_x)
             combined = torch.cat((transformed_templates, x_sample), axis=1)
