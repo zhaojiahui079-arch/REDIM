@@ -34,7 +34,7 @@ def Adultloader(batchSize, missing_rate=0.2):
         train_dataset,
         batch_size=batchSize,
         shuffle=True,
-        drop_last=False
+        drop_last=True
     )
 
     test_dataset = list(zip(test_sample, test_combined, test_mask))
